@@ -1,0 +1,843 @@
+<!DOCTYPE html>
+<html class="no-js" lang="">
+	<head>
+		<meta charset="utf-8" />
+		<meta http-equiv="x-ua-compatible" content="ie=edge" />
+		<title>Dashboard | page</title>
+		<meta name="description" content="" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<!-- Place favicon.ico in the root directory -->
+		<link rel="apple-touch-icon" sizes="180x180" href="./assets/img/favicon/apple-touch-icon.png" />
+		<link rel="icon" type="image/png" sizes="32x32" href="./assets/img/favicon/favicon-32x32.png" />
+		<link rel="icon" type="image/png" sizes="16x16" href="./assets/img/favicon/favicon-16x16.png" />
+		<link rel="manifest" href="assets/img/favicon/site.webmanifest" />
+
+		<!-- CSS here -->
+		<link rel="stylesheet" href="assets/css/bootstrap.min.css" />
+		<link rel="stylesheet" href="assets/css/style.css" />
+		<link rel="stylesheet" href="assets/css/responsive.css" />
+	</head>
+	<body>
+		<div class="box-body f-14">
+			<button type="button" class="sideBar-Btn"><img src="assets/img/icon/sideBar-btn-arrow.svg" alt="" /></button>
+			<!-- side bar start -->
+			<aside class="side-bar">
+				<a href="" class="sideLogo"
+					><i><img src="assets/img/logo-icon.png" alt="" /></i> <span><img src="assets/img/logo-text.png" alt="" /></span
+				></a>
+				<nav>
+					<ul>
+						<li>
+							<a href="" class="active">
+								<i><img src="assets/img/icon/nav-1.svg" alt="" /></i>
+								<span>All Boards</span>
+							</a>
+						</li>
+						<li>
+							<a href="">
+								<i><img src="assets/img/icon/nav-2.svg" alt="" /></i>
+								<span>Estimating</span>
+							</a>
+						</li>
+						<li>
+							<a href="">
+								<i><img src="assets/img/icon/nav-3.svg" alt="" /></i>
+								<span>On Field</span>
+							</a>
+						</li>
+						<li>
+							<a href="">
+								<i><img src="assets/img/icon/nav-4.svg" alt="" /></i>
+								<span>Billing</span>
+							</a>
+						</li>
+						<li>
+							<a href="">
+								<i><img src="assets/img/icon/nav-5.svg" alt="" /></i>
+								<span>Customers</span>
+							</a>
+						</li>
+						<li>
+							<a href="">
+								<i><img src="assets/img/icon/nav-6.svg" alt="" /></i>
+								<span>Settings</span>
+							</a>
+						</li>
+						<li>
+							<a href="" class="Logout-btn">
+								<i><img src="assets/img/icon/logout.svg" alt="" /></i>
+								<span>Logout</span>
+							</a>
+						</li>
+					</ul>
+				</nav>
+			</aside>
+			<!-- side bar start -->
+
+			<main>
+				<!-- header-area START -->
+				<header class="header-area">
+					<div class="container">
+						<div class="d-flex align-items-center justify-content-between">
+							<div class="header__content__left">
+								<h5>Good morning, Jacob Jones!</h5>
+							</div>
+							<div class="header__content__right">
+								<div class="search__box">
+									<i class=""><img src="assets/img/icon/src-14px.svg" alt="" /></i>
+									<input type="text" placeholder="Search here..." />
+									<button type="button"><img src="assets/img/icon/k-icon.svg" alt="" /></button>
+								</div>
+								<div class="notification-wrapper">
+									<button id="notifyBtn" class="notify-btn red-dot">
+										<img src="assets/img/icon/ball-icon.svg" alt="Notification" />
+									</button>
+
+									<div id="notifyList" class="notify-list hidden">
+										<a href="">🔔 New message from Admin</a>
+										<a href="">📢 Your order has shipped!</a>
+										<a href="">💬 You have 3 new comments</a>
+									</div>
+								</div>
+								<div class="user-dropdown-wrapper">
+									<button id="userBtn" class="user-btn">
+										<img src="assets/img/user-img.png" alt="User" class="user-img" />
+										<span class="user-name">Jacob Jones</span>
+										<span class="arrow"><img src="assets/img/icon/down-arrow.svg" alt="" /></span>
+									</button>
+
+									<div id="userMenu" class="user-menu">
+										<a href="">Profile</a>
+										<a href="">Settings</a>
+										<a href="">Dashboard</a>
+										<a href="">Logout</a>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</header>
+				<!-- header-area END -->
+
+				<!--------- Section START ---------->
+				<section class="deshboard-area overflow-hidden">
+					<div class="container p-4">
+						<div class="allBoard__content">
+							<div class="d-flex align-items-center justify-content-between mb-4">
+								<h3 class="mb-0 fw-bold">All Boards</h3>
+								<a href="" class="thm_btn py-2"
+									><i><img src="assets/img/icon/plus-white-12px.svg" alt="" /></i> <span>Add Board</span></a
+								>
+							</div>
+							<div class="overflow-x-scroll">
+								<div class="filter__wrapper mb-4">
+									<div class="src__input">
+										<a href=""><img src="assets/img/icon/src-14px.svg" alt="" /></a>
+										<input type="text" placeholder="Search by Job Name" />
+									</div>
+									<div class="filter-menu">
+										<button class="dropdown-btn" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+											<i><img src="assets/img/icon/user-filter.svg" alt="" /></i>
+											Filter by Customer
+											<span><img src="assets/img/icon/down-arrow-b100.svg" alt="" /></span>
+										</button>
+
+										<ul class="dropdown-menu shadow-sm">
+											<li><a class="dropdown-item" href="#">Web Design</a></li>
+											<li><a class="dropdown-item" href="#">Development</a></li>
+											<li><a class="dropdown-item" href="#">App Design</a></li>
+										</ul>
+									</div>
+									<div class="filter-menu">
+										<button class="dropdown-btn" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+											<i><img src="assets/img/icon/user-add.svg" alt="" /></i>
+											Filter by Assignee
+											<span><img src="assets/img/icon/down-arrow-b100.svg" alt="" /></span>
+										</button>
+
+										<ul class="dropdown-menu shadow-sm">
+											<li><a class="dropdown-item" href="#">Web Design</a></li>
+											<li><a class="dropdown-item" href="#">Development</a></li>
+											<li><a class="dropdown-item" href="#">App Design</a></li>
+										</ul>
+									</div>
+									<div class="filter-menu">
+										<button class="dropdown-btn" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+											<i><img src="assets/img/icon/bag.svg" alt="" /></i>
+											Filter by Project Type
+											<span><img src="assets/img/icon/down-arrow-b100.svg" alt="" /></span>
+										</button>
+
+										<ul class="dropdown-menu shadow-sm">
+											<li><a class="dropdown-item" href="#">Web Design</a></li>
+											<li><a class="dropdown-item" href="#">Development</a></li>
+											<li><a class="dropdown-item" href="#">App Design</a></li>
+										</ul>
+									</div>
+									<div class="filter-menu">
+										<button class="dropdown-btn" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+											<i><img src="assets/img/icon/checkBox-squre-icon.svg" alt="" /></i>
+											sort by priority
+											<span><img src="assets/img/icon/down-arrow-b100.svg" alt="" /></span>
+										</button>
+
+										<ul class="dropdown-menu shadow-sm">
+											<li><a class="dropdown-item" href="#">Web Design</a></li>
+											<li><a class="dropdown-item" href="#">Development</a></li>
+											<li><a class="dropdown-item" href="#">App Design</a></li>
+										</ul>
+									</div>
+								</div>
+							</div>
+							<div class="singel__board mb-4 pb-3">
+								<div class="singel__board__top mb-3">
+									<a href=""><img src="assets/img/icon/down-triagl.svg" alt="" /></a>
+									<label for="" class="bg-blue text-white py-1 px-2 rounded-1 fw-bold text-uppercase">Ready to Bid</label>
+									<span>5</span>
+									<button type="button"><img src="assets/img/icon/more-fill.svg" alt="" /></button>
+								</div>
+								<div class="table__block">
+									<table class="table item-9">
+										<thead>
+											<tr>
+												<td></td>
+												<td>Job Name</td>
+												<td>Address</td>
+												<td>Due Date</td>
+												<td>Customer</td>
+												<td>Project Type</td>
+												<td>Assignee</td>
+												<td>Priority</td>
+												<td>Action</td>
+											</tr>
+										</thead>
+										<tbody>
+											<tr>
+												<td>
+													<div class="form-check">
+														<input class="form-check-input" type="checkbox" value="" id="checkDefault" />
+													</div>
+												</td>
+												<td>Kitchen Remodel – Smith Residence</td>
+												<td>457 Park Ave, New York, NY</td>
+												<td>Oct 23, 2025</td>
+												<td>John Smith</td>
+												<td>Residential Renovation</td>
+												<td>
+													<span class="ass-text">JJ</span>
+												</td>
+												<td class="text-red">High Priority</td>
+												<td>
+													<a href=""><img src="assets/img/icon/more-fill-23px.svg" alt="" /></a>
+												</td>
+											</tr>
+											<tr>
+												<td>
+													<div class="form-check">
+														<input class="form-check-input" type="checkbox" value="" id="checkDefault" />
+													</div>
+												</td>
+												<td>Kitchen Remodel – Smith Residence</td>
+												<td>457 Park Ave, New York, NY</td>
+												<td>Oct 23, 2025</td>
+												<td>John Smith</td>
+												<td>Residential Renovation</td>
+												<td>
+													<span class="ass-text">JJ</span>
+												</td>
+												<td class="text-red">High Priority</td>
+												<td>
+													<a href=""><img src="assets/img/icon/more-fill-23px.svg" alt="" /></a>
+												</td>
+											</tr>
+											<tr>
+												<td>
+													<div class="form-check">
+														<input class="form-check-input" type="checkbox" value="" id="checkDefault" />
+													</div>
+												</td>
+												<td>Kitchen Remodel – Smith Residence</td>
+												<td>457 Park Ave, New York, NY</td>
+												<td>Oct 23, 2025</td>
+												<td>John Smith</td>
+												<td>Residential Renovation</td>
+												<td>
+													<span class="ass-text">JJ</span>
+												</td>
+												<td class="text-red">High Priority</td>
+												<td>
+													<a href=""><img src="assets/img/icon/more-fill-23px.svg" alt="" /></a>
+												</td>
+											</tr>
+											<tr>
+												<td>
+													<div class="form-check">
+														<input class="form-check-input" type="checkbox" value="" id="checkDefault" />
+													</div>
+												</td>
+												<td>Kitchen Remodel – Smith Residence</td>
+												<td>457 Park Ave, New York, NY</td>
+												<td>Oct 23, 2025</td>
+												<td>John Smith</td>
+												<td>Residential Renovation</td>
+												<td>
+													<span class="ass-text">JJ</span>
+												</td>
+												<td class="text-red">High Priority</td>
+												<td>
+													<a href=""><img src="assets/img/icon/more-fill-23px.svg" alt="" /></a>
+												</td>
+											</tr>
+											<tr>
+												<td>
+													<div class="form-check">
+														<input class="form-check-input" type="checkbox" value="" id="checkDefault" />
+													</div>
+												</td>
+												<td>Kitchen Remodel – Smith Residence</td>
+												<td>457 Park Ave, New York, NY</td>
+												<td>Oct 23, 2025</td>
+												<td>John Smith</td>
+												<td>Residential Renovation</td>
+												<td>
+													<span class="ass-text">JJ</span>
+												</td>
+												<td class="text-red">High Priority</td>
+												<td>
+													<a href=""><img src="assets/img/icon/more-fill-23px.svg" alt="" /></a>
+												</td>
+											</tr>
+										</tbody>
+									</table>
+								</div>
+								<a href="" class="d-flex align-items-center gap-2 fw-medium text-b100"><img src="assets/img/icon/plus-icon.svg" alt="" /> Add Task</a>
+							</div>
+							<div class="singel__board mb-4 pb-3">
+								<div class="singel__board__top mb-3">
+									<a href=""><img src="assets/img/icon/down-triagl.svg" alt="" /></a>
+									<label for="" class="bg-yellow text-white py-1 px-2 rounded-1 fw-bold text-uppercase">In Progress</label>
+									<span>5</span>
+									<button type="button"><img src="assets/img/icon/more-fill.svg" alt="" /></button>
+								</div>
+								<div class="table__block">
+									<table class="table item-9">
+										<thead>
+											<tr>
+												<td></td>
+												<td>Job Name</td>
+												<td>Address</td>
+												<td>Due Date</td>
+												<td>Customer</td>
+												<td>Project Type</td>
+												<td>Assignee</td>
+												<td>Priority</td>
+												<td>Action</td>
+											</tr>
+										</thead>
+										<tbody>
+											<tr>
+												<td>
+													<div class="form-check">
+														<input class="form-check-input" type="checkbox" value="" id="checkDefault" />
+													</div>
+												</td>
+												<td>Kitchen Remodel – Smith Residence</td>
+												<td>457 Park Ave, New York, NY</td>
+												<td>Oct 23, 2025</td>
+												<td>John Smith</td>
+												<td>Residential Renovation</td>
+												<td>
+													<span class="ass-text">JJ</span>
+												</td>
+												<td class="text-red">High Priority</td>
+												<td>
+													<a href=""><img src="assets/img/icon/more-fill-23px.svg" alt="" /></a>
+												</td>
+											</tr>
+											<tr>
+												<td>
+													<div class="form-check">
+														<input class="form-check-input" type="checkbox" value="" id="checkDefault" />
+													</div>
+												</td>
+												<td>Kitchen Remodel – Smith Residence</td>
+												<td>457 Park Ave, New York, NY</td>
+												<td>Oct 23, 2025</td>
+												<td>John Smith</td>
+												<td>Residential Renovation</td>
+												<td>
+													<span class="ass-text">JJ</span>
+												</td>
+												<td class="text-red">High Priority</td>
+												<td>
+													<a href=""><img src="assets/img/icon/more-fill-23px.svg" alt="" /></a>
+												</td>
+											</tr>
+											<tr>
+												<td>
+													<div class="form-check">
+														<input class="form-check-input" type="checkbox" value="" id="checkDefault" />
+													</div>
+												</td>
+												<td>Kitchen Remodel – Smith Residence</td>
+												<td>457 Park Ave, New York, NY</td>
+												<td>Oct 23, 2025</td>
+												<td>John Smith</td>
+												<td>Residential Renovation</td>
+												<td>
+													<span class="ass-text">JJ</span>
+												</td>
+												<td class="text-red">High Priority</td>
+												<td>
+													<a href=""><img src="assets/img/icon/more-fill-23px.svg" alt="" /></a>
+												</td>
+											</tr>
+											<tr>
+												<td>
+													<div class="form-check">
+														<input class="form-check-input" type="checkbox" value="" id="checkDefault" />
+													</div>
+												</td>
+												<td>Kitchen Remodel – Smith Residence</td>
+												<td>457 Park Ave, New York, NY</td>
+												<td>Oct 23, 2025</td>
+												<td>John Smith</td>
+												<td>Residential Renovation</td>
+												<td>
+													<span class="ass-text">JJ</span>
+												</td>
+												<td class="text-red">High Priority</td>
+												<td>
+													<a href=""><img src="assets/img/icon/more-fill-23px.svg" alt="" /></a>
+												</td>
+											</tr>
+											<tr>
+												<td>
+													<div class="form-check">
+														<input class="form-check-input" type="checkbox" value="" id="checkDefault" />
+													</div>
+												</td>
+												<td>Kitchen Remodel – Smith Residence</td>
+												<td>457 Park Ave, New York, NY</td>
+												<td>Oct 23, 2025</td>
+												<td>John Smith</td>
+												<td>Residential Renovation</td>
+												<td>
+													<span class="ass-text">JJ</span>
+												</td>
+												<td class="text-red">High Priority</td>
+												<td>
+													<a href=""><img src="assets/img/icon/more-fill-23px.svg" alt="" /></a>
+												</td>
+											</tr>
+										</tbody>
+									</table>
+								</div>
+								<a href="" class="d-flex align-items-center gap-2 fw-medium text-b100"><img src="assets/img/icon/plus-icon.svg" alt="" /> Add Task</a>
+							</div>
+							<div class="singel__board mb-4 pb-3">
+								<div class="singel__board__top mb-3">
+									<a href=""><img src="assets/img/icon/down-triagl.svg" alt="" /></a>
+									<label for="" class="bg-yellow-light text-white py-1 px-2 rounded-1 fw-bold text-uppercase">Waiting on Client</label>
+									<span>5</span>
+									<button type="button"><img src="assets/img/icon/more-fill.svg" alt="" /></button>
+								</div>
+								<div class="table__block">
+									<table class="table item-9">
+										<thead>
+											<tr>
+												<td></td>
+												<td>Job Name</td>
+												<td>Address</td>
+												<td>Due Date</td>
+												<td>Customer</td>
+												<td>Project Type</td>
+												<td>Assignee</td>
+												<td>Priority</td>
+												<td>Action</td>
+											</tr>
+										</thead>
+										<tbody>
+											<tr>
+												<td>
+													<div class="form-check">
+														<input class="form-check-input" type="checkbox" value="" id="checkDefault" />
+													</div>
+												</td>
+												<td>Kitchen Remodel – Smith Residence</td>
+												<td>457 Park Ave, New York, NY</td>
+												<td>Oct 23, 2025</td>
+												<td>John Smith</td>
+												<td>Residential Renovation</td>
+												<td>
+													<span class="ass-text">JJ</span>
+												</td>
+												<td class="text-yellow">High Priority</td>
+												<td>
+													<a href=""><img src="assets/img/icon/more-fill-23px.svg" alt="" /></a>
+												</td>
+											</tr>
+											<tr>
+												<td>
+													<div class="form-check">
+														<input class="form-check-input" type="checkbox" value="" id="checkDefault" />
+													</div>
+												</td>
+												<td>Kitchen Remodel – Smith Residence</td>
+												<td>457 Park Ave, New York, NY</td>
+												<td>Oct 23, 2025</td>
+												<td>John Smith</td>
+												<td>Residential Renovation</td>
+												<td>
+													<span class="ass-text">JJ</span>
+												</td>
+												<td class="text-yellow">High Priority</td>
+												<td>
+													<a href=""><img src="assets/img/icon/more-fill-23px.svg" alt="" /></a>
+												</td>
+											</tr>
+											<tr>
+												<td>
+													<div class="form-check">
+														<input class="form-check-input" type="checkbox" value="" id="checkDefault" />
+													</div>
+												</td>
+												<td>Kitchen Remodel – Smith Residence</td>
+												<td>457 Park Ave, New York, NY</td>
+												<td>Oct 23, 2025</td>
+												<td>John Smith</td>
+												<td>Residential Renovation</td>
+												<td>
+													<span class="ass-text">JJ</span>
+												</td>
+												<td class="text-yellow">High Priority</td>
+												<td>
+													<a href=""><img src="assets/img/icon/more-fill-23px.svg" alt="" /></a>
+												</td>
+											</tr>
+											<tr>
+												<td>
+													<div class="form-check">
+														<input class="form-check-input" type="checkbox" value="" id="checkDefault" />
+													</div>
+												</td>
+												<td>Kitchen Remodel – Smith Residence</td>
+												<td>457 Park Ave, New York, NY</td>
+												<td>Oct 23, 2025</td>
+												<td>John Smith</td>
+												<td>Residential Renovation</td>
+												<td>
+													<span class="ass-text">JJ</span>
+												</td>
+												<td class="text-yellow">High Priority</td>
+												<td>
+													<a href=""><img src="assets/img/icon/more-fill-23px.svg" alt="" /></a>
+												</td>
+											</tr>
+											<tr>
+												<td>
+													<div class="form-check">
+														<input class="form-check-input" type="checkbox" value="" id="checkDefault" />
+													</div>
+												</td>
+												<td>Kitchen Remodel – Smith Residence</td>
+												<td>457 Park Ave, New York, NY</td>
+												<td>Oct 23, 2025</td>
+												<td>John Smith</td>
+												<td>Residential Renovation</td>
+												<td>
+													<span class="ass-text">JJ</span>
+												</td>
+												<td class="text-yellow">High Priority</td>
+												<td>
+													<a href=""><img src="assets/img/icon/more-fill-23px.svg" alt="" /></a>
+												</td>
+											</tr>
+										</tbody>
+									</table>
+								</div>
+								<a href="" class="d-flex align-items-center gap-2 fw-medium text-b100"><img src="assets/img/icon/plus-icon.svg" alt="" /> Add Task</a>
+							</div>
+							<div class="singel__board mb-4 pb-3">
+								<div class="singel__board__top mb-3">
+									<a href=""><img src="assets/img/icon/down-triagl.svg" alt="" /></a>
+									<label for="" class="bg-green text-white py-1 px-2 rounded-1 fw-bold text-uppercase">Completed</label>
+									<span>3</span>
+									<button type="button"><img src="assets/img/icon/more-fill.svg" alt="" /></button>
+								</div>
+								<div class="table__block">
+									<table class="table item-9">
+										<thead>
+											<tr>
+												<td></td>
+												<td>Job Name</td>
+												<td>Address</td>
+												<td>Due Date</td>
+												<td>Customer</td>
+												<td>Project Type</td>
+												<td>Assignee</td>
+												<td>Priority</td>
+												<td>Action</td>
+											</tr>
+										</thead>
+										<tbody>
+											<tr>
+												<td>
+													<div class="form-check">
+														<input class="form-check-input" type="checkbox" value="" id="checkDefault" />
+													</div>
+												</td>
+												<td>Kitchen Remodel – Smith Residence</td>
+												<td>457 Park Ave, New York, NY</td>
+												<td>Oct 23, 2025</td>
+												<td>John Smith</td>
+												<td>Residential Renovation</td>
+												<td>
+													<span class="ass-text">JJ</span>
+												</td>
+												<td class="text-green">High Priority</td>
+												<td>
+													<a href=""><img src="assets/img/icon/more-fill-23px.svg" alt="" /></a>
+												</td>
+											</tr>
+											<tr>
+												<td>
+													<div class="form-check">
+														<input class="form-check-input" type="checkbox" value="" id="checkDefault" />
+													</div>
+												</td>
+												<td>Kitchen Remodel – Smith Residence</td>
+												<td>457 Park Ave, New York, NY</td>
+												<td>Oct 23, 2025</td>
+												<td>John Smith</td>
+												<td>Residential Renovation</td>
+												<td>
+													<span class="ass-text">JJ</span>
+												</td>
+												<td class="text-green">High Priority</td>
+												<td>
+													<a href=""><img src="assets/img/icon/more-fill-23px.svg" alt="" /></a>
+												</td>
+											</tr>
+											<tr>
+												<td>
+													<div class="form-check">
+														<input class="form-check-input" type="checkbox" value="" id="checkDefault" />
+													</div>
+												</td>
+												<td>Kitchen Remodel – Smith Residence</td>
+												<td>457 Park Ave, New York, NY</td>
+												<td>Oct 23, 2025</td>
+												<td>John Smith</td>
+												<td>Residential Renovation</td>
+												<td>
+													<span class="ass-text">JJ</span>
+												</td>
+												<td class="text-green">High Priority</td>
+												<td>
+													<a href=""><img src="assets/img/icon/more-fill-23px.svg" alt="" /></a>
+												</td>
+											</tr>
+										</tbody>
+									</table>
+								</div>
+								<a href="" class="d-flex align-items-center gap-2 fw-medium text-b100"><img src="assets/img/icon/plus-icon.svg" alt="" /> Add Task</a>
+							</div>
+							<div class="singel__board mb-4 pb-3">
+								<div class="singel__board__top mb-3">
+									<a href=""><img src="assets/img/icon/down-triagl.svg" alt="" /></a>
+									<label for="" class="bg-red text-white py-1 px-2 rounded-1 fw-bold text-uppercase">On Hold</label>
+									<span>3</span>
+									<button type="button"><img src="assets/img/icon/more-fill.svg" alt="" /></button>
+								</div>
+								<div class="table__block">
+									<table class="table item-9">
+										<thead>
+											<tr>
+												<td></td>
+												<td>Job Name</td>
+												<td>Address</td>
+												<td>Due Date</td>
+												<td>Customer</td>
+												<td>Project Type</td>
+												<td>Assignee</td>
+												<td>Priority</td>
+												<td>Action</td>
+											</tr>
+										</thead>
+										<tbody>
+											<tr>
+												<td>
+													<div class="form-check">
+														<input class="form-check-input" type="checkbox" value="" id="checkDefault" />
+													</div>
+												</td>
+												<td>Kitchen Remodel – Smith Residence</td>
+												<td>457 Park Ave, New York, NY</td>
+												<td>Oct 23, 2025</td>
+												<td>John Smith</td>
+												<td>Residential Renovation</td>
+												<td>
+													<span class="ass-text">JJ</span>
+												</td>
+												<td class="text-red">High Priority</td>
+												<td>
+													<a href=""><img src="assets/img/icon/more-fill-23px.svg" alt="" /></a>
+												</td>
+											</tr>
+											<tr>
+												<td>
+													<div class="form-check">
+														<input class="form-check-input" type="checkbox" value="" id="checkDefault" />
+													</div>
+												</td>
+												<td>Kitchen Remodel – Smith Residence</td>
+												<td>457 Park Ave, New York, NY</td>
+												<td>Oct 23, 2025</td>
+												<td>John Smith</td>
+												<td>Residential Renovation</td>
+												<td>
+													<span class="ass-text">JJ</span>
+												</td>
+												<td class="text-red">High Priority</td>
+												<td>
+													<a href=""><img src="assets/img/icon/more-fill-23px.svg" alt="" /></a>
+												</td>
+											</tr>
+											<tr>
+												<td>
+													<div class="form-check">
+														<input class="form-check-input" type="checkbox" value="" id="checkDefault" />
+													</div>
+												</td>
+												<td>Kitchen Remodel – Smith Residence</td>
+												<td>457 Park Ave, New York, NY</td>
+												<td>Oct 23, 2025</td>
+												<td>John Smith</td>
+												<td>Residential Renovation</td>
+												<td>
+													<span class="ass-text">JJ</span>
+												</td>
+												<td class="text-red">High Priority</td>
+												<td>
+													<a href=""><img src="assets/img/icon/more-fill-23px.svg" alt="" /></a>
+												</td>
+											</tr>
+										</tbody>
+									</table>
+								</div>
+								<a href="" class="d-flex align-items-center gap-2 fw-medium text-b100"><img src="assets/img/icon/plus-icon.svg" alt="" /> Add Task</a>
+							</div>
+							<div class="singel__board">
+								<div class="singel__board__top mb-3">
+									<a href=""><img src="assets/img/icon/down-triagl.svg" alt="" /></a>
+									<label for="" class="bg-b75 text-white py-1 px-2 rounded-1 fw-bold text-uppercase">Ready to Bid</label>
+									<span>3</span>
+									<button type="button"><img src="assets/img/icon/more-fill.svg" alt="" /></button>
+								</div>
+								<div class="table__block">
+									<table class="table item-9">
+										<thead>
+											<tr>
+												<td></td>
+												<td>Job Name</td>
+												<td>Address</td>
+												<td>Due Date</td>
+												<td>Customer</td>
+												<td>Project Type</td>
+												<td>Assignee</td>
+												<td>Priority</td>
+												<td>Action</td>
+											</tr>
+										</thead>
+										<tbody>
+											<tr>
+												<td>
+													<div class="form-check">
+														<input class="form-check-input" type="checkbox" value="" id="checkDefault" />
+													</div>
+												</td>
+												<td>Kitchen Remodel – Smith Residence</td>
+												<td>457 Park Ave, New York, NY</td>
+												<td>Oct 23, 2025</td>
+												<td>John Smith</td>
+												<td>Residential Renovation</td>
+												<td>
+													<span class="ass-text">JJ</span>
+												</td>
+												<td class="text-b100">High Priority</td>
+												<td>
+													<a href=""><img src="assets/img/icon/more-fill-23px.svg" alt="" /></a>
+												</td>
+											</tr>
+											<tr>
+												<td>
+													<div class="form-check">
+														<input class="form-check-input" type="checkbox" value="" id="checkDefault" />
+													</div>
+												</td>
+												<td>Kitchen Remodel – Smith Residence</td>
+												<td>457 Park Ave, New York, NY</td>
+												<td>Oct 23, 2025</td>
+												<td>John Smith</td>
+												<td>Residential Renovation</td>
+												<td>
+													<span class="ass-text">JJ</span>
+												</td>
+												<td class="text-b100">High Priority</td>
+												<td>
+													<a href=""><img src="assets/img/icon/more-fill-23px.svg" alt="" /></a>
+												</td>
+											</tr>
+											<tr>
+												<td>
+													<div class="form-check">
+														<input class="form-check-input" type="checkbox" value="" id="checkDefault" />
+													</div>
+												</td>
+												<td>Kitchen Remodel – Smith Residence</td>
+												<td>457 Park Ave, New York, NY</td>
+												<td>Oct 23, 2025</td>
+												<td>John Smith</td>
+												<td>Residential Renovation</td>
+												<td>
+													<span class="ass-text">JJ</span>
+												</td>
+												<td class="text-b100">High Priority</td>
+												<td>
+													<a href=""><img src="assets/img/icon/more-fill-23px.svg" alt="" /></a>
+												</td>
+											</tr>
+										</tbody>
+									</table>
+								</div>
+								<a href="" class="d-flex align-items-center gap-2 fw-medium text-b100"><img src="assets/img/icon/plus-icon.svg" alt="" /> Add Task</a>
+							</div>
+						</div>
+					</div>
+				</section>
+				<!--------- Section End ---------->
+
+				<!---------footer Section START ---------->
+				<footer class="footer-area">
+					<div class="container">
+						<div class="d-flex align-items-center justify-content-between">
+							<p class="mb-0">© 2025 Tzeva. All Rights Reserved.</p>
+							<ul>
+								<li><a href="">Privacy</a></li>
+								<li><a href="">Terms of Service</a></li>
+								<li><a href="">Help & FAQ</a></li>
+							</ul>
+						</div>
+					</div>
+				</footer>
+				<!---------footer Section End ---------->
+			</main>
+		</div>
+
+		<!-- JS here -->
+		<script src="assets/js/jquery-3.4.1.min.js"></script>
+		<script src="assets/js/bootstrap.bundle.min.js"></script>
+		<script src="assets/js/main.js"></script>
+	</body>
+</html>

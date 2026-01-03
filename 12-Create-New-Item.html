@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html class="no-js" lang="">
+	<head>
+		<meta charset="utf-8" />
+		<meta http-equiv="x-ua-compatible" content="ie=edge" />
+		<title>12 Create New Item | Dashboard</title>
+		<meta name="description" content="" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<!-- Place favicon.ico in the root directory -->
+		<link rel="apple-touch-icon" sizes="180x180" href="./assets/img/favicon/apple-touch-icon.png" />
+		<link rel="icon" type="image/png" sizes="32x32" href="./assets/img/favicon/favicon-32x32.png" />
+		<link rel="icon" type="image/png" sizes="16x16" href="./assets/img/favicon/favicon-16x16.png" />
+		<link rel="manifest" href="assets/img/favicon/site.webmanifest" />
+
+		<!-- CSS here -->
+		<link rel="stylesheet" href="assets/css/nice-select.css" />
+		<link rel="stylesheet" href="assets/css/bootstrap.min.css" />
+		<link rel="stylesheet" href="assets/css/style.css" />
+		<link rel="stylesheet" href="assets/css/responsive.css" />
+	</head>
+	<body>
+		<div class="box-body">
+			<button type="button" class="sideBar-Btn"><img src="assets/img/icon/sideBar-btn-arrow.svg" alt="" /></button>
+			<!-- side bar start -->
+			<aside class="side-bar">
+				<a href="" class="sideLogo"
+					><i><img src="assets/img/logo-icon.png" alt="" /></i> <span><img src="assets/img/logo-text.png" alt="" /></span
+				></a>
+				<nav>
+					<ul>
+						<li>
+							<a href="">
+								<i><img src="assets/img/icon/nav-1.svg" alt="" /></i>
+								<span>All Boards</span>
+							</a>
+						</li>
+						<li>
+							<a href="">
+								<i><img src="assets/img/icon/nav-2.svg" alt="" /></i>
+								<span>Estimating</span>
+							</a>
+						</li>
+						<li>
+							<a href="">
+								<i><img src="assets/img/icon/nav-3.svg" alt="" /></i>
+								<span>On Field</span>
+							</a>
+						</li>
+						<li>
+							<a href="">
+								<i><img src="assets/img/icon/nav-4.svg" alt="" /></i>
+								<span>Billing</span>
+							</a>
+						</li>
+						<li>
+							<a href="">
+								<i><img src="assets/img/icon/nav-5.svg" alt="" /></i>
+								<span>Customers</span>
+							</a>
+						</li>
+						<li>
+							<a href="">
+								<i><img src="assets/img/icon/nav-6.svg" alt="" /></i>
+								<span>Settings</span>
+							</a>
+						</li>
+						<li>
+							<a href="" class="Logout-btn">
+								<i><img src="assets/img/icon/logout.svg" alt="" /></i>
+								<span>Logout</span>
+							</a>
+						</li>
+					</ul>
+				</nav>
+			</aside>
+			<!-- side bar start -->
+
+			<main>
+				<!-- header-area START -->
+				<header class="header-area">
+					<div class="container">
+						<div class="d-flex align-items-center justify-content-between">
+							<div class="header__content__left">
+								<h5>Good morning, Jacob Jones!</h5>
+							</div>
+							<div class="header__content__right">
+								<div class="search__box">
+									<i class=""><img src="assets/img/icon/src-14px.svg" alt="" /></i>
+									<input type="text" placeholder="Search here..." />
+									<button type="button"><img src="assets/img/icon/k-icon.svg" alt="" /></button>
+								</div>
+								<div class="notification-wrapper">
+									<button id="notifyBtn" class="notify-btn red-dot">
+										<img src="assets/img/icon/ball-icon.svg" alt="Notification" />
+									</button>
+
+									<div id="notifyList" class="notify-list hidden">
+										<a href="">🔔 New message from Admin</a>
+										<a href="">📢 Your order has shipped!</a>
+										<a href="">💬 You have 3 new comments</a>
+									</div>
+								</div>
+								<div class="user-dropdown-wrapper">
+									<button id="userBtn" class="user-btn">
+										<img src="assets/img/user-img.png" alt="User" class="user-img" />
+										<span class="user-name">Jacob Jones</span>
+										<span class="arrow"><img src="assets/img/icon/down-arrow.svg" alt="" /></span>
+									</button>
+
+									<div id="userMenu" class="user-menu">
+										<a href="">Profile</a>
+										<a href="">Settings</a>
+										<a href="">Dashboard</a>
+										<a href="">Logout</a>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</header>
+				<!-- header-area END -->
+
+				<div class="Breadcrumb__nav">
+					<ul>
+						<li><a href="index.html">All Boards</a></li>
+						<li><img src="assets/img/icon/right-arrow.svg" alt="" /></li>
+						<li><a href="" class="active">Create New Item</a></li>
+					</ul>
+				</div>
+
+				<!--------- Section START ---------->
+				<section class="deshboard-area min-vh-auto mb-5">
+					<div class="container p-4">
+						<div class="create__newJob">
+							<div class="section__header">
+								<h2 class="m-0 fw-bold">Create New Item</h2>
+							</div>
+							<hr class="my-4 hr-b50" />
+							<div class="create__newJob__form v2 pt-2">
+								<div class="row gx-5">
+									<div class="col-lg-6">
+										<div class="row">
+											<div class="col-12">
+												<div class="input__block">
+													<label for="">Item Name</label>
+													<input type="text" placeholder="e.g., Ceiling Paint – Matte Finish" />
+												</div>
+											</div>
+											<div class="col-12">
+												<div class="select__block">
+													<label for="">Category</label>
+													<div class="select-h">
+														<select class="select-blk wide">
+															<option selected disabled>Select Category</option>
+															<option>Web Design</option>
+															<option>Development</option>
+															<option>App Design</option>
+															<option>Marketing</option>
+														</select>
+													</div>
+												</div>
+											</div>
+											<div class="col-12">
+												<div class="select__block">
+													<label for="">Quantity</label>
+													<div class="select-h">
+														<select class="select-blk wide">
+															<option selected disabled>Select Quantity</option>
+															<option>Web Design</option>
+															<option>Development</option>
+															<option>App Design</option>
+															<option>Marketing</option>
+														</select>
+													</div>
+												</div>
+											</div>
+										</div>
+									</div>
+									<div class="col-lg-6">
+										<div class="row">
+											<div class="col-12">
+												<div class="select__block">
+													<label for="">Unit</label>
+													<div class="select-h">
+														<select class="select-blk wide">
+															<option selected disabled>Select Unit</option>
+															<option>Web Design</option>
+															<option>Development</option>
+															<option>App Design</option>
+															<option>Marketing</option>
+														</select>
+													</div>
+												</div>
+											</div>
+											<div class="col-12">
+												<div class="input__block">
+													<label for="">Unit Price ($)</label>
+													<input type="text" placeholder="Enter Price" />
+												</div>
+											</div>
+											<div class="col-12">
+												<div class="input__block">
+													<label for="">Description</label>
+													<input type="text" placeholder="Enter Includes two coats of matte-finish ceiling paint with touchups." />
+												</div>
+											</div>
+											<div class="col-12">
+												<div class="select__block">
+													<label for="">Group</label>
+													<div class="select-h">
+														<select class="select-blk wide">
+															<option selected disabled>Select Group Name</option>
+															<option>Web Design</option>
+															<option>Development</option>
+															<option>App Design</option>
+															<option>Marketing</option>
+														</select>
+													</div>
+												</div>
+											</div>
+										</div>
+									</div>
+									<div class="col-lg-12">
+										<hr class="my-4 hr-b50" />
+										<div class="d-flex align-items-center justify-content-end gap-3">
+											<a href="" class="thm_btn thm_btn--gray">Cancel</a>
+											<a href="" class="thm_btn"><img src="assets/img/icon/plus-white-12px.svg" alt="" /> Save Item</a>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</section>
+				<!--------- Section End ---------->
+
+				<!---------footer Section START ---------->
+				<footer class="footer-area">
+					<div class="container">
+						<div class="d-flex align-items-center justify-content-between">
+							<p class="mb-0">© 2025 Tzeva. All Rights Reserved.</p>
+							<ul>
+								<li><a href="">Privacy</a></li>
+								<li><a href="">Terms of Service</a></li>
+								<li><a href="">Help & FAQ</a></li>
+							</ul>
+						</div>
+					</div>
+				</footer>
+				<!---------footer Section End ---------->
+			</main>
+		</div>
+
+		<!-- JS here -->
+		<script src="assets/js/jquery-3.4.1.min.js"></script>
+		<script src="assets/js/bootstrap.bundle.min.js"></script>
+		<script src="assets/js/jquery.nice-select.min.js"></script>
+		<script src="assets/js/main.js"></script>
+	</body>
+</html>

@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html class="no-js" lang="">
+	<head>
+		<meta charset="utf-8" />
+		<meta http-equiv="x-ua-compatible" content="ie=edge" />
+		<title>Create New Job | Dashboard</title>
+		<meta name="description" content="" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<!-- Place favicon.ico in the root directory -->
+		<link rel="apple-touch-icon" sizes="180x180" href="./assets/img/favicon/apple-touch-icon.png" />
+		<link rel="icon" type="image/png" sizes="32x32" href="./assets/img/favicon/favicon-32x32.png" />
+		<link rel="icon" type="image/png" sizes="16x16" href="./assets/img/favicon/favicon-16x16.png" />
+		<link rel="manifest" href="assets/img/favicon/site.webmanifest" />
+
+		<!-- CSS here -->
+		<link rel="stylesheet" href="assets/css/nice-select.css" />
+		<link rel="stylesheet" href="assets/css/bootstrap.min.css" />
+		<link rel="stylesheet" href="assets/css/style.css" />
+		<link rel="stylesheet" href="assets/css/responsive.css" />
+	</head>
+	<body>
+		<div class="box-body">
+			<button type="button" class="sideBar-Btn"><img src="assets/img/icon/sideBar-btn-arrow.svg" alt="" /></button>
+			<!-- side bar start -->
+			<aside class="side-bar">
+				<a href="" class="sideLogo"
+					><i><img src="assets/img/logo-icon.png" alt="" /></i> <span><img src="assets/img/logo-text.png" alt="" /></span
+				></a>
+				<nav>
+					<ul>
+						<li>
+							<a href="">
+								<i><img src="assets/img/icon/nav-1.svg" alt="" /></i>
+								<span>All Boards</span>
+							</a>
+						</li>
+						<li>
+							<a href="">
+								<i><img src="assets/img/icon/nav-2.svg" alt="" /></i>
+								<span>Estimating</span>
+							</a>
+						</li>
+						<li>
+							<a href="">
+								<i><img src="assets/img/icon/nav-3.svg" alt="" /></i>
+								<span>On Field</span>
+							</a>
+						</li>
+						<li>
+							<a href="">
+								<i><img src="assets/img/icon/nav-4.svg" alt="" /></i>
+								<span>Billing</span>
+							</a>
+						</li>
+						<li>
+							<a href="">
+								<i><img src="assets/img/icon/nav-5.svg" alt="" /></i>
+								<span>Customers</span>
+							</a>
+						</li>
+						<li>
+							<a href="">
+								<i><img src="assets/img/icon/nav-6.svg" alt="" /></i>
+								<span>Settings</span>
+							</a>
+						</li>
+						<li>
+							<a href="" class="Logout-btn">
+								<i><img src="assets/img/icon/logout.svg" alt="" /></i>
+								<span>Logout</span>
+							</a>
+						</li>
+					</ul>
+				</nav>
+			</aside>
+			<!-- side bar start -->
+
+			<main>
+				<!-- header-area START -->
+				<header class="header-area">
+					<div class="container">
+						<div class="d-flex align-items-center justify-content-between">
+							<div class="header__content__left">
+								<h5>Good morning, Jacob Jones!</h5>
+							</div>
+							<div class="header__content__right">
+								<div class="search__box">
+									<i class=""><img src="assets/img/icon/src-14px.svg" alt="" /></i>
+									<input type="text" placeholder="Search here..." />
+									<button type="button"><img src="assets/img/icon/k-icon.svg" alt="" /></button>
+								</div>
+								<div class="notification-wrapper">
+									<button id="notifyBtn" class="notify-btn red-dot">
+										<img src="assets/img/icon/ball-icon.svg" alt="Notification" />
+									</button>
+
+									<div id="notifyList" class="notify-list hidden">
+										<a href="">🔔 New message from Admin</a>
+										<a href="">📢 Your order has shipped!</a>
+										<a href="">💬 You have 3 new comments</a>
+									</div>
+								</div>
+								<div class="user-dropdown-wrapper">
+									<button id="userBtn" class="user-btn">
+										<img src="assets/img/user-img.png" alt="User" class="user-img" />
+										<span class="user-name">Jacob Jones</span>
+										<span class="arrow"><img src="assets/img/icon/down-arrow.svg" alt="" /></span>
+									</button>
+
+									<div id="userMenu" class="user-menu">
+										<a href="">Profile</a>
+										<a href="">Settings</a>
+										<a href="">Dashboard</a>
+										<a href="">Logout</a>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</header>
+				<!-- header-area END -->
+
+				<div class="Breadcrumb__nav">
+					<ul>
+						<li><a href="index.html">All Boards</a></li>
+						<li><img src="assets/img/icon/right-arrow.svg" alt="" /></li>
+						<li><a href="" class="active">Create New Job</a></li>
+					</ul>
+				</div>
+
+				<!--------- Section START ---------->
+				<section class="deshboard-area">
+					<div class="container p-4">
+						<div class="create__newJob">
+							<div class="section__header">
+								<h2 class="m-0 fw-bold">Create New Job</h2>
+							</div>
+							<hr class="my-4 hr-b50" />
+							<div class="create__newJob__form">
+								<div class="row gx-5">
+									<div class="col-lg-6">
+										<div class="row">
+											<div class="col-12">
+												<div class="input__block">
+													<label for="">Job Name</label>
+													<input type="text" placeholder="e.g., Kitchen Renovation – Smith Residence" />
+												</div>
+											</div>
+											<div class="col-12">
+												<div class="input__block">
+													<label for="">Address</label>
+													<input type="text" placeholder="Enter Address" />
+												</div>
+											</div>
+											<div class="col-12">
+												<div class="input__block">
+													<label for="">Access Code/Instructions/Apartment</label>
+													<input type="text" placeholder="Enter Access Code/Instructions/Apartment" />
+												</div>
+											</div>
+											<div class="col-12">
+												<div class="select__block">
+													<label for="">Job Type</label>
+													<div class="select-h">
+														<select class="select-blk wide">
+															<option selected disabled>Select Job Type</option>
+															<option>Web Design</option>
+															<option>Development</option>
+															<option>App Design</option>
+															<option>Marketing</option>
+														</select>
+													</div>
+												</div>
+											</div>
+											<div class="col-12">
+												<div class="input__block">
+													<label for="">bidding due date</label>
+													<input type="text" placeholder="Select Bidding Due Date" />
+												</div>
+											</div>
+											<div class="col-12">
+												<div class="select__block">
+													<div class="d-flex align-items-center justify-content-between mb-12">
+														<label for="">Customer</label>
+														<a href="" class="text-org fw-bold"> <span class="fs-5">+</span> Add New</a>
+													</div>
+													<div class="select-h">
+														<select class="select-blk wide">
+															<option selected disabled>Select Customer</option>
+															<option>Web Design</option>
+															<option>Development</option>
+															<option>App Design</option>
+															<option>Marketing</option>
+														</select>
+													</div>
+												</div>
+											</div>
+											<div class="col-12">
+												<div class="select__block">
+													<div class="d-flex align-items-center justify-content-between mb-12">
+														<label for="">Customer Contact</label>
+														<a href="" class="text-org fw-bold"> <span class="fs-5">+</span> Add New</a>
+													</div>
+													<div class="select-h">
+														<select class="select-blk wide">
+															<option selected disabled>Select Customer Contact</option>
+															<option>Web Design</option>
+															<option>Development</option>
+															<option>App Design</option>
+															<option>Marketing</option>
+														</select>
+													</div>
+												</div>
+											</div>
+											<div class="col-12 mb-4">
+												<div class="radio__block">
+													<label for="" class="fw-medium mb-12">Priority</label>
+													<div class="radio-wrapper">
+														<div class="form-check">
+															<input class="form-check-input" type="radio" name="radioDefault" id="High" />
+															<label class="form-check-label" for="High"> <i class="d-inline-block bg-red"></i> High </label>
+														</div>
+														<div class="form-check">
+															<input class="form-check-input" type="radio" name="radioDefault" id="Medium" checked />
+															<label class="form-check-label" for="Medium"> <i class="d-inline-block bg-yellow"></i> Medium </label>
+														</div>
+														<div class="form-check">
+															<input class="form-check-input" type="radio" name="radioDefault" id="Low" />
+															<label class="form-check-label" for="Low"> <i class="d-inline-block bg-green"></i> Low </label>
+														</div>
+													</div>
+												</div>
+											</div>
+											<div class="col-12 mb-4">
+												<div class="file__Attachments">
+													<div class="d-flex align-items-center justify-content-between mb-3">
+														<label for="" class="fw-medium">Upload Attachments</label>
+														<span class="f-14 text-b100">Supported PDFs, images, ZIPs</span>
+													</div>
+													<div class="row gx-4 gy-4">
+														<div class="col-xxl-3 col-xl-6 col-md-6">
+															<div class="file__Upload d-flex align-items-center justify-content-center">
+																<label for="pdf-file" class="text-org d-flex align-items-center justify-content-center flex-column">
+																	<img src="assets/img/icon/upload-icon.svg" class="my-2" alt="" />
+																	Upload file
+																</label>
+																<input type="file" id="pdf-file" class="opacity-0 position-absolute" />
+															</div>
+														</div>
+														<div class="col-xxl-3 col-xl-6 col-md-6">
+															<div class="file__Upload__block">
+																<span>Image</span>
+																<picture>
+																	<img src="assets/img/Upload-img.png" alt="" />
+																</picture>
+																<div class="file__Upload__option">
+																	<a href=""><img src="assets/img/icon/download-icon.svg" alt="" /></a>
+																	<a href=""><img src="assets/img/icon/delete.svg" alt="" /></a>
+																</div>
+															</div>
+														</div>
+														<div class="col-xxl-3 col-xl-6 col-md-6">
+															<div class="file__Upload__block">
+																<span class="bg-org">PDF</span>
+																<label for="">file.pdf</label>
+																<picture> </picture>
+																<div class="file__Upload__option">
+																	<a href=""><img src="assets/img/icon/download-icon.svg" alt="" /></a>
+																	<a href=""><img src="assets/img/icon/delete.svg" alt="" /></a>
+																</div>
+															</div>
+														</div>
+														<div class="col-xxl-3 col-xl-6 col-md-6">
+															<div class="file__Upload__block">
+																<span class="bg-org">ZIPs</span>
+																<label for="">file.pdf</label>
+																<picture> </picture>
+																<div class="file__Upload__option">
+																	<a href=""><img src="assets/img/icon/download-icon.svg" alt="" /></a>
+																	<a href=""><img src="assets/img/icon/delete.svg" alt="" /></a>
+																</div>
+															</div>
+														</div>
+													</div>
+												</div>
+											</div>
+											<div class="col-12">
+												<div class="file__Attachments">
+													<div class="d-flex align-items-center justify-content-between mb-3">
+														<label for="" class="fw-medium">Upload Attachments</label>
+														<span class="f-14 text-b100">Supported PDFs, images, ZIPs</span>
+													</div>
+													<div class="file__Upload file__Upload--big d-flex align-items-center justify-content-center">
+														<label for="pdf-file" class="text-org d-flex align-items-center justify-content-center">
+															<img src="assets/img/icon/upload-icon.svg" class="mx-2" alt="" />
+															Upload proposal pdf file
+														</label>
+														<input type="file" id="pdf-file" class="opacity-0 position-absolute" />
+													</div>
+												</div>
+											</div>
+										</div>
+									</div>
+									<div class="col-lg-6">
+										<div class="row">
+											<div class="col-12">
+												<div class="input__block">
+													<label for="">Notes</label>
+													<textarea name="" id="" placeholder="Enter any special instructions or internal notes here…"></textarea>
+												</div>
+											</div>
+											<div class="col-12">
+												<div class="input__block">
+													<label for="">Sruly Notes</label>
+													<textarea name="" id="" placeholder="Enter sruly notes here…"></textarea>
+												</div>
+											</div>
+											<div class="col-12">
+												<div class="input__block">
+													<div class="d-flex align-items-center justify-content-between mb-12">
+														<label for="">Add Links</label>
+														<a href="" class="text-org fw-bold"> <span class="fs-5">+</span> Add Link</a>
+													</div>
+													<input type="text" placeholder="Enter Link Title" class="mb-12" />
+													<input type="text" placeholder="Enter Link" class="mb-12" />
+													<input type="text" placeholder="Enter Description" class="mb-12" />
+												</div>
+											</div>
+											<div class="col-12">
+												<div class="Links__content">
+													<label for="" class="fw-medium mb-3">Added Links</label>
+													<div class="box_content f-14">
+														<a href=""><img src="assets/img/icon/up-arrow.svg" alt="" /></a>
+														<ul>
+															<li>
+																<span>Title :</span>
+																Paint Color Guide
+															</li>
+															<li>
+																<span>Description :</span>
+																Official color reference chart for all approved wall finishes.
+															</li>
+															<li>
+																<span>Link :</span>
+																https://www.paintbrand.com/colors2025
+															</li>
+														</ul>
+													</div>
+												</div>
+											</div>
+											<div class="col-12">
+												<div class="input__block">
+													<div class="d-flex align-items-center justify-content-between mb-12">
+														<label for="">Add Stage</label>
+														<a href="" class="text-org fw-bold"> <span class="fs-5">+</span> Add Stage</a>
+													</div>
+													<div class="row">
+														<div class="col-6">
+															<div class="select__block mb-0">
+																<div class="select-h">
+																	<select class="select-blk wide">
+																		<option selected disabled>Select Assignee</option>
+																		<option>Web Design</option>
+																		<option>Development</option>
+																		<option>App Design</option>
+																		<option>Marketing</option>
+																	</select>
+																</div>
+															</div>
+														</div>
+														<div class="col-6">
+															<div class="input__block mb-0">
+																<input type="date" placeholder="Select Due Date" />
+															</div>
+														</div>
+													</div>
+												</div>
+											</div>
+											<div class="col-12">
+												<div class="input__block">
+													<label for="">Added Stage</label>
+													<div class="box_content f-14">
+														<ul class="flex-row">
+															<li>
+																<span>Stage Name :</span>
+																Surface Preparation
+															</li>
+															<li>
+																<span>Assignee :</span>
+																John Smith
+															</li>
+															<li>
+																<span>Stage Due Date :</span>
+																Nov 3, 2025
+															</li>
+														</ul>
+													</div>
+												</div>
+											</div>
+											<div class="col-12">
+												<div class="input__block">
+													<label for="">Colors</label>
+													<input type="text" placeholder="Enter Colors" />
+												</div>
+											</div>
+											<div class="col-12">
+												<div class="input__block mb-0">
+													<label for="" class="">Tax Status</label>
+													<div class="d-flex gap-3">
+														<div class="form-check">
+															<input class="form-check-input" type="checkbox" value="" id="Capital" />
+															<label for="Capital">Capital improvement</label>
+														</div>
+														<div class="form-check">
+															<input class="form-check-input" type="checkbox" value="" id="Exempt" />
+															<label for="Exempt">Tax Exempt</label>
+														</div>
+													</div>
+												</div>
+											</div>
+										</div>
+									</div>
+									<div class="col-lg-12">
+										<hr class="my-4 hr-b50" />
+										<div class="d-flex align-items-center justify-content-end gap-3">
+											<a href="" class="thm_btn thm_btn--gray">Cancel</a>
+											<a href="" class="thm_btn"><img src="assets/img/icon/plus-white-12px.svg" alt="" /> Create Job</a>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</section>
+				<!--------- Section End ---------->
+
+				<!---------footer Section START ---------->
+				<footer class="footer-area">
+					<div class="container">
+						<div class="d-flex align-items-center justify-content-between">
+							<p class="mb-0">© 2025 Tzeva. All Rights Reserved.</p>
+							<ul>
+								<li><a href="">Privacy</a></li>
+								<li><a href="">Terms of Service</a></li>
+								<li><a href="">Help & FAQ</a></li>
+							</ul>
+						</div>
+					</div>
+				</footer>
+				<!---------footer Section End ---------->
+			</main>
+		</div>
+
+		<!-- JS here -->
+		<script src="assets/js/jquery-3.4.1.min.js"></script>
+		<script src="assets/js/bootstrap.bundle.min.js"></script>
+		<script src="assets/js/jquery.nice-select.min.js"></script>
+		<script src="assets/js/main.js"></script>
+		<script>
+			document.getElementById("pdf-file").addEventListener("change", function () {
+				let fileName = this.files[0]?.name || "Upload proposal pdf file";
+
+				// label select করে text replace করি
+				document.querySelector('label[for="pdf-file"]').innerHTML = `<img src="assets/img/icon/upload-icon.svg" class="mx-2" alt=""> ${fileName}`;
+			});
+		</script>
+	</body>
+</html>
